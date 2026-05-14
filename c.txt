@@ -1,0 +1,12 @@
+sudo apt update sudo apt install openjdk-8-jdk -y
+
+jdk -version
+
+
+Array sum
+1) java install
+2)download:- wget https://downloads.sourceforge.net/project/mpjexpress/releases/mpj-vo_44.tar.gz
+3)extract:- tar -xvzf mpj-vo_44/opt/mpj
+4)move:-sudo mv mpj-vo_44/opt/mpj
+  nano ~/.bashrc
+5) export :- MPJ_HOME=/opt/mpj
